@@ -3,7 +3,7 @@
 
 ## Meeskonna liikmed
 1. Esialgne "back-end" realiseerimine, andmebaasid – Igor
-2. Front-end, koodi unit testimine - Vjatšeslav, Nikolay
+2. Front-end, koodi unit testimine – Vjatšeslav, Nikolay
 
 ## Kasutatud tehnoloogiad
 
