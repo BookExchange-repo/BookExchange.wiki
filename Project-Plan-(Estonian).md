@@ -11,7 +11,7 @@
 2. Gradle
 3. MariaDB
 4. Aurelia
-5. CSS Framework (nt Bootstrap)
+5. Semantic UI
 
 ## Iteratsioonid
 ### 1. Iteratsioon - Veebilehe ja back-end'i mock-up, Backend'i ja Frontend'i liidestus
