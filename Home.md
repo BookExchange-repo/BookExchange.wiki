@@ -1,3 +1,4 @@
 Welcome to the BookExchange wiki!
 
 * <a href="Project-Plan-(Estonian)">Project Plan (Estonian)</a>
+* <a href="Principles-of-BookExchange-Development-(Lean)">Principles of BookExchange Development (Lean)</a>
