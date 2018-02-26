@@ -101,7 +101,7 @@ All BookExchange developers must respect each other.
 
 ### **2\. Eliminate Waste**
 
-In our project, there must only be necessary functionality.
+In our project, there must be only necessary functionality and we should concentrate on tasks, which increases the internal value of our product.
 
 ### **3\. Defer Commitment**
 
