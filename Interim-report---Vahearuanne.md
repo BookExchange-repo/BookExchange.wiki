@@ -81,7 +81,7 @@ database setup, spring boot, github initial setup, participation in the group me
 
 github project setup, organization of the meetings, participation in the group meeting, analysis work, Aurelia integration
 
-##### Nikolay:
+#### Nikolay:
 
 HTML/CSS template, participation in the group meeting, Trello setup, project plan
 
@@ -95,22 +95,22 @@ Current status of our project: the backend development is almost done for the fi
 5 Lean principles we would like to integrate in our development
 ===============================================================
 
-1\. Respect People
+### **1\. Respect People**
 
 All BookExchange developers must respect each other.
 
-2\. Eliminate Waste
+### **2\. Eliminate Waste**
 
 In our project there must only be necessary functionality.
 
-3\. Defer Commitment
+### **3\. Defer Commitment**
 
 After testing the website, we must decide if some functionality is necessary or not.
 
-4\. Create Knowledge
+### **4\. Create Knowledge**
 
 Short development cycles, early testing, frequent feedback from the customer.
 
-5\. Optimise The Whole
+### **5\. Optimise The Whole**
 
 Standardization. "Think wide, do little, do mistakes quickly, teach well."
