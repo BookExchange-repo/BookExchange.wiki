@@ -8,7 +8,7 @@ Members: Igor Podgainõi, Vjatšeslav Tšetšnev, Nikolay Kopa
 First Iteration User Stories
 ============================
 
-As a user I want to see all books, so that I can get an overview on books.
+### As a user I want to see all books, so that I can get an overview on books.
 
 *   Database setup, API and Spring Boot configuration: Igor
 
@@ -40,7 +40,7 @@ As a user I want to see all books, so that I can get an overview on books.
 
 * * *
 
-As a user I want to see book’s details page, so that I can get more information about a book.
+### As a user I want to see book’s details page, so that I can get more information about a book.
 
 *   Database setup, API and Spring Boot configuration: Igor
 
