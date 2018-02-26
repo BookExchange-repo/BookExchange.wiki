@@ -105,7 +105,7 @@ In our project, there must only be necessary functionality.
 
 ### **3\. Defer Commitment**
 
-After testing the website, we must decide if some functionality is necessary or not.
+Making a decision at the right time. Decide each time, whether the decision should be done immediately or it can be postponed. 
 
 ### **4\. Create Knowledge**
 
