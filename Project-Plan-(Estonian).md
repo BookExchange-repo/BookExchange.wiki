@@ -1,9 +1,9 @@
 # Projektiplaan
-### Project BookExchange<br>Tiim: Jteam
+### Project BookMarket<br>Tiim: Jteam
 
 ## Meeskonna liikmed
 1. Esialgne "back-end" realiseerimine, andmebaasid – Igor
-2. Front-end, koodi unit testimine – Vjatšeslav, Nikolay
+2. Front-end, Aurelia, Disain – Vjatšeslav, Nikolay
 
 ## Kasutatud tehnoloogiad
 
@@ -15,23 +15,13 @@
 
 ## Iteratsioonid
 ### 1. Iteratsioon - Veebilehe ja back-end'i mock-up, Backend'i ja Frontend'i liidestus
-* **On vaja koostada mock-up'i, kus on näidatud sisse loginud ja ei ole sisse loginud kasutaja funktsionaalsus.**
+* **On vaja koostada mock-up'i, kus on näidatud ei ole sisse loginud kasutaja funktsionaalsus.**
 
 Kuidas ei ole sisse loginud kasutaja näeb:
 1. Pealeht
 2. Raamatude nimekiri
 3. Kuulutuste nimekiri
 4. Kuulutuse leht
-5. Registreering
-6. Login leht
-
-<br>Kuidas sisse loginud kasutaja näeb:
-1. Pealeht
-2. Raamatude nimekiri
-3. Kuulutuste nimekiri
-4. Kuulutuse leht
-5. Kuulutuse lisamine
-6. Kuulutuse kinnitamine<br><br>
 
 * **Samuti on vaja realiseerida demo konsoolis**
 
@@ -48,8 +38,7 @@ Konsoolis realiseeritakse:
 Andmebaasis realiseeritakse:
 1. Kasutajad
 2. Raamatud
-3. Kuulutused
-4. Tegevuste ajalugu<br><br>
+3. Kuulutused<br><br>
 
 ### 2. Iteratsioon - Veebilehe tegemine
 * **Veebilehe esialgse UI loomine**
