@@ -10,6 +10,7 @@ We have conducted a retrospective on our team's work during the first iteration 
 ## **LESS**
 
 * Less be distracted by secondary tasks
+* Less concentration only on your own tasks
 
 ## **START**
 
