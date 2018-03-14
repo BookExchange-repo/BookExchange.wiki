@@ -5,6 +5,7 @@ We have conducted a retrospective on our team's work during the first iteration 
 * Communicate more constructively with each other
 * Evaluate individual tasks more thoroughly (work amount, who should be doing them, etc.)
 * Concentrate more on the end goal of creating an MVP for an end-user
+* More attention to complexities of team member's tasks
 
 ## **LESS**
 
