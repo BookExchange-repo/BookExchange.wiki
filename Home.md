@@ -4,3 +4,4 @@ Welcome to the BookExchange wiki!
 * <a href="Principles-of-BookExchange-Development-(Lean)">Principles of BookExchange Development (Lean)</a>
 * <a href="Interim-report---Vahearuanne">Interim report / Vahearuanne</a>
 * <a href="API-Documentation">API Documentation</a>
+* <a href="Retrospective">Retrospective</a>
