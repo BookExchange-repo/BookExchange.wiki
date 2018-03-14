@@ -26,3 +26,4 @@ We have conducted a retrospective on our team's work during the first iteration 
 
 * Keep the continuous process of integration of the backend with the frontend
 * Keep informing others on the current task process
+* Keep meeting up together to discuss the project
