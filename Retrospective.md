@@ -1,12 +1,26 @@
-**MORE**
-Communicate more with each other
-Evaluate more the tasks
+We have conducted a retrospective on our team's work during the first iteration and evaluated the following criteria:
 
-**LESS**
-Less be distracted by secondary tasks
+## **MORE**
 
-**START**
-Start work on extra functionality
+* Communicate more constructively with each other
+* Evaluate individual tasks more thoroughly (work amount, who should be doing them, etc.)
+* Concentrate more on the end goal of creating an MVP for an end-user
 
-**STOP**
-**KEEP**
+## **LESS**
+
+* Less be distracted by secondary tasks
+
+## **START**
+
+* Start working on primary extra functionality
+* Start working on the second iteration as soon as possible
+
+## **STOP**
+
+* Stop setting too many goals for the project
+* Stop paying attention to unimportant details
+
+## **KEEP**
+
+* Keep the continuous process of integration of the backend with the frontend
+* Keep informing others on the current task process
