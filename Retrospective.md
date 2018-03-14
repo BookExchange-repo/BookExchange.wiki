@@ -7,6 +7,7 @@ We have conducted a retrospective on our team's work during the first iteration 
 * Concentrate more on the end goal of creating an MVP for an end-user
 * More attention to complexities of team member's tasks
 * Asking for help more in difficult situations
+* Integrating lean principles
 
 ## **LESS**
 
@@ -28,3 +29,4 @@ We have conducted a retrospective on our team's work during the first iteration 
 * Keep the continuous process of integration of the backend with the frontend
 * Keep informing others on the current task process
 * Keep meeting up together to discuss the project
+* Paying enough attention to design and UI
