@@ -1,5 +1,3 @@
-# Second Iteration Agile User Stories
-
 For the second iteration, we have selected following items from the backlog. 
 
 Each item is rewritten as an agile user story, is divided into tasks. Each task has a person responsible for it. We discussed the difficulties in our group and after discussion, we came to the final story points.
