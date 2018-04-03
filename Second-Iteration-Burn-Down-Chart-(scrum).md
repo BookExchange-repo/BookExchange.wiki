@@ -1,0 +1,1 @@
+[**Second Iteration Burn Down Chart (scrum)**](https://www.dropbox.com/s/9drh9jx75irzjbt/secondIterationBurnDownChart.png?dl=0)
