@@ -6,3 +6,4 @@ Welcome to the BookExchange wiki!
 * <a href="API-Documentation">API Documentation</a>
 * <a href="Retrospective">Retrospective</a>
 * <a href="Second-Iteration-Agile-User-Stories">**Second Iteration Agile User Stories**</a>
+* <a href="https://www.dropbox.com/s/9drh9jx75irzjbt/secondIterationBurnDownChart.png?dl=0">Second Iteration Burn Down Chart (scrum)</a>
