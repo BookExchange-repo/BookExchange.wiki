@@ -49,7 +49,6 @@ Kuidas ei ole sisse loginud kasutaja näeb:
 3. Kuulutuste nimekiri
 4. Kuulutuse leht
 5. Registreering
-6. Otsing
 7. Login leht
 
 <br>Kuidas sisse loginud kasutaja näeb:
@@ -61,7 +60,6 @@ Kuidas ei ole sisse loginud kasutaja näeb:
 6. Kuulutuse kinnitamine
 7. Otsing
 8. Teated (notifications)
-9. Kirikast<br><br>
 
 * **Välis API'd**
 1. Amazon Book API
