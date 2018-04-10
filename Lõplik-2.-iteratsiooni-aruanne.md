@@ -77,6 +77,8 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
 * Ausalt öeldes, me tegime kõike ja isegi rohkem ja põhjalikum kui planeerisime.
 * Nii et, kõik oli tehtud.
 ## 10. Millised probleemid jäid lahendada 3. iteratsiooniks?
-Meie Burn-Down chart-il on näha et esimene nädal või kaks edasiliikumine oli aeglasem kui näiteks kahel viimasel nädalatel. Tahaks seda parandada, et edasiliikumise kiirus oleks pluss miinus konstantne kogu iteratsiooni ajal.
+Meie <a href="https://www.dropbox.com/s/m0wslq94pkrdkcf/burndown-2-iteration-final.jpg?dl=0">Burn-Down chart-il</a> on näha et esimene nädal või kaks edasiliikumine oli aeglasem kui näiteks kahel viimasel nädalatel. Tahaks seda parandada, et edasiliikumise kiirus oleks pluss miinus konstantne kogu iteratsiooni ajal.
+## 11. Lõplik burndown chart
+* <a href="https://www.dropbox.com/s/m0wslq94pkrdkcf/burndown-2-iteration-final.jpg?dl=0">**Lõplik burndown chart**</a>
 
 
