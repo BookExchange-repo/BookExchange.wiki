@@ -60,7 +60,7 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
   * eBay
 * Eestis:
   * Okidoki
-  * Kuldnebors (Hõbedane seljanka)
+  * Kuldnebors
   * Osta.ee
 ## 8. Aga mis on meie projekti eelis?
 * BookMarket on spetsialiseerunud platvorm, mis tegeleb ainult raamatutega
