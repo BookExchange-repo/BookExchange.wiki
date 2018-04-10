@@ -7,5 +7,5 @@ Welcome to the BookExchange wiki!
 * <a href="Retrospective">Retrospective</a>
 * <a href="Second-Iteration-Agile-User-Stories">**Second Iteration Agile User Stories**</a>
 * <a href="https://www.dropbox.com/s/9drh9jx75irzjbt/secondIterationBurnDownChart.png?dl=0">Second Iteration Burn Down Chart (scrum) 04.04.18</a>
-*** <a href="https://www.dropbox.com/s/m0wslq94pkrdkcf/burndown-2-iteration-final.jpg?dl=0">Second Iteration Burn Down Chart (scrum) 10.04.18 lõplik, uuendatud</a>**
-*** <a href="https://github.com/BookExchange-repo/BookExchange/wiki/L%C3%B5plik-2.-iteratsiooni-aruanne">Lõplik 2. iteratsiooni aruanne</a>**
+* <a href="https://www.dropbox.com/s/m0wslq94pkrdkcf/burndown-2-iteration-final.jpg?dl=0">**Second Iteration Burn Down Chart (scrum) 10.04.18 lõplik, uuendatud**</a>
+* <a href="https://github.com/BookExchange-repo/BookExchange/wiki/L%C3%B5plik-2.-iteratsiooni-aruanne">**Lõplik 2. iteratsiooni aruanne**</a>
