@@ -1,5 +1,5 @@
 ## 1. Idee
-Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee põhineb Ameerika ja Saksamaa populaarsel nähtusel (“garage sale” ja “Bücherflohmarkt” - raamatukirbuturg). Niisugune raamatukirbuturg on tihti üliõpilaste poolt ise korraldatud ülikoolilinnaku sees.
+Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee põhineb Ameerika ja Saksamaa populaarsetel nähtustel (“garage sale” ja “Bücherflohmarkt” - raamatukirbuturg). Niisugune raamatukirbuturg on tihti üliõpilaste poolt ise korraldatud ülikoolilinnakul.
 ## 2. Mis tegelikult on BookMarket? Millist toodet teie grupp arendab?
 * BookMarket on tark platvorm, mis võimaldab mugavalt korraldada raamatute ostu ja müüki.
 * Teenus on mõeldud lokaalseks kasutuseks Eesti raames.
@@ -35,7 +35,7 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
 * Veel väga palju väikesi optimeeringuid ja detaile
 ## 5. Kes mida tegi? Millised olid iga tiimiliikme panused?
 * Igor
-* Backend (Spring Boot, Gradle)
+  * Backend (Spring Boot, Gradle)
   * Andmebaas (MariaDB)
   * VPS-i seadistamine (ka tarkvara paigaldamine - CentOS 7, Lighttpd)
 * Vjatšeslav
@@ -71,7 +71,7 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
     * Mitte ainult ingliskeelsed raamatud, aga ka eestikeelsed
     * Meie poolt on arendatud “parser”-i kood, mis otsib allikatel nagu Amazon, Google Books, Rahvaraamat ja Ester.
   * Arenenud filtreerimine raamatute valimisele soovitud linnade järgi, kategooria järgi, raamatu olukorra järgi, keele järgi, kuid ka nende sorteerimine
-  * “My Watchlist” realisatsioon, et muuta ostmise protsessi veel mugavaks.
+  * “My Watchlist” realisatsioon, et muuta ostmise protsessi veel mugavamaks.
 * Me keskendusime mitte ainult saidi funktsionaalsuse, ja ka sellele, et kasutajaliides oleks kerge kasutada ja intuitiivselt lihtsalt aru saada (usability)
 ## 9. Mis jäi tegemata 2. iteratsioonis? Taskid, mis tegemata jäid
 * Ausalt öeldes, me tegime kõike ja isegi rohkem ja põhjalikum kui planeerisime.
