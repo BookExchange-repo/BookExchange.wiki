@@ -71,7 +71,7 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
     * Mitte ainult ingliskeelsed raamatud, aga eestikeelsed ka
     * Meie poolt on arendatud “parser”i kood, mis otsib allikatel nagu Amazon, Google Books, Rahvaraamat ja Ester.
   * Arenenud filtreerimine raamatute valimisele soovitud linnade järgi, kategooria järgi, raamatu olukorra järgi, keele järgi, kuid ka nende sorteerimine
-  * “Minu jälgimisnimekirja” realisatsioon, et muuta müügi protsessi veel mugavaks.
+  * “Minu jälgimisnimekirja” realisatsioon, et muuta ostmise protsessi veel mugavaks.
 * Me keskendusime mitte ainult saidi funktsionaalsuse, ja ka sellele, et kasutajaliides oleks kerge kasutada ja intuitiivselt lihtsalt aru saada (usability)
 ## 9. Mis jäi tegemata 2. iteratsioonis? Taskid, mis tegemata jäid
 * Ausalt öeldes, me tegime kõike ja isegi rohkem ja põhjalikum kui planeerisime.
