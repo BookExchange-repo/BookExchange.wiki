@@ -58,7 +58,6 @@ Kuidas ei ole sisse loginud kasutaja näeb:
 4. Kuulutuse leht
 5. Kuulutuse lisamine
 6. Kuulutuse kinnitamine
-7. Otsing
 8. Teated (notifications)
 
 * **Välis API'd**
