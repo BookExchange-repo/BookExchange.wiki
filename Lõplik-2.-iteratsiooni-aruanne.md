@@ -38,6 +38,7 @@ Inimesed on alati tahtnud müüa ja osta kasutatud raamatuid. Meie projekti idee
   * Backend (Spring Boot, Gradle)
   * Andmebaas (MariaDB)
   * VPS-i seadistamine (ka tarkvara paigaldamine - CentOS 7, Lighttpd)
+  * Testide kirjutamine (kasutades framework'e JUnit 4, Mockito, PowerMock)
 * Vjatšeslav
   * Peamiselt Aureliaga töötamine (ECMAScript Next)
   * Lisaks HTML ja disaini UI täiendamine, usability  (Semantic UI, jQuery)
