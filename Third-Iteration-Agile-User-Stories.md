@@ -14,7 +14,7 @@ Each item is rewritten as an agile user story and divided into tasks. Each task 
 * The design works: Nikolay 1
 * Backend works, modification of API-s to make pagination on the backend part: Igor 3
 
-### As a user, I want to have a statistics, in order to be able to see the trends on the BookMarket website (e.g. how many books were sold, how many books are currently for sale, what is the most popular category, the most “popular” city):
+### As a user, I want to see the statistics and trends of the BookMarket website (e.g. how many books were sold, how many books are currently for sale, what is the most popular category, the most “popular” city), in order to get more familiar with the website and sales:
 * Aurelia implementation: Vjatseslav 3
 * The design works: Nikolay 1
 * Backend works including the creation of the new API: Igor 3
