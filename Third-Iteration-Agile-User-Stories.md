@@ -11,21 +11,21 @@ Each item is rewritten as an agile user story and divided into tasks. Each task 
  
 ### As a user, I want to have a pagination, in order to have a better overview of books and have faster loading times:
 * Aurelia implementation: Vjatseslav 5
-* Design works: Nikolay 1
+* The design works: Nikolay 1
 * Backend works, modification of API-s to make pagination on the backend part: Igor 3
 
 ### As a user, I want to have a statistics, in order to be able to see the trends on the BookMarket website (e.g. how many books were sold, how many books are currently for sale, what is the most popular category, the most “popular” city):
 * Aurelia implementation: Vjatseslav 3
-* Design works: Nikolay 1
-* Backend works including creation of the new API: Igor 3
+* The design works: Nikolay 1
+* Backend works including the creation of the new API: Igor 3
 
 ### As a logged in user, I want to be able to delete my book sell order, in order to have a better control of my data:
 * Aurelia implementation: Vjatseslav 3
-* Backend modifications including creation of the new API-s: Igor 1
+* Backend modifications including the creation of the new API-s: Igor 1
 
 ### As a logged in user, I want to be able to activate or deactivate my book sell order, in order to have a better control on my sell orders and better plan my selling activity:
 * Aurelia implementation: Vjatseslav 3
-* Backend modifications including creation of the new API-s: Igor 3
+* Backend modifications including the creation of the new API-s: Igor 3
 
 ### As a logged in user, I want to be able to add a book to MyWatchlist on AllBooks page, in order not to have to go to a specific Book page each time and to make this process faster:
 * Aurelia implementation: Vjatseslav 3
@@ -38,10 +38,10 @@ Each item is rewritten as an agile user story and divided into tasks. Each task 
 
 ### As a user, I want to have a visual representation on the books offered for sale on the website in form of the map, so that I can have a fast understanding on in what cities books are currently being offered:
 * Google Map integration and styling: Nikolay 3
-* Creating of the new API, database work: Igor 3
+* Creating the new API, database work: Igor 3
 
 ### As a user, I want to have a better and more functional main page of the website, so that I would have a better overview on the thing going on on the website (e.g. Latest books additions):
-* Design refresh of the homepage including Latest books additions, Google Maps and Statisctics: Nikolay 3
+* Design refresh of the homepage including Latest books additions, Google Maps, and Statistics: Nikolay 3
 * Parallax effect: Nikolay 1
 
 ### As a user, I want to have a mobile version of the website, so that I can access it on my mobile phone.
