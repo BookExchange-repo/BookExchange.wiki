@@ -9,5 +9,5 @@ Welcome to the BookExchange wiki!
 * <a href="https://www.dropbox.com/s/9drh9jx75irzjbt/secondIterationBurnDownChart.png?dl=0">Second Iteration Burn Down Chart (scrum) 04.04.18</a>
 * <a href="https://www.dropbox.com/s/m0wslq94pkrdkcf/burndown-2-iteration-final.jpg?dl=0">**Second Iteration Burn Down Chart (scrum) 10.04.18 lõplik, uuendatud**</a>
 * <a href="L%C3%B5plik-2.-iteratsiooni-aruanne">**Lõplik 2. iteratsiooni aruanne (Estonian)**</a>
-* <a href="Turvatest-25.04.2018">Turvatest 25.04.2018 (**final version in work**) </a>
+* <a href="Turvatest-25.04.2018">Turvatest 25.04.2018</a>
 * <a href="A-B-Testing">A/B Testing Report</a>
