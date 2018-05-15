@@ -29,7 +29,7 @@
 ## 4. Kellele on BookMarket suunatud?
 Põhimõtteliselt kõigile inimestele, kellele meeldib raamatuid lugeda ja kasutatud või uued raamatud interneti kaudu odavalt osta või mugavalt müüja. Üks fookusgrupp oleks näiteks tudengid, kellele on tihti vaja mingi raamat lugeda, mis raamatukogus ei ole ja kellel raha ressurss on piiratud.
 
-## 7. Meil on palju konkurente:
+## 5. Meil on palju konkurente:
 **Maailmas:**
 
 * Amazon
@@ -41,7 +41,7 @@ Põhimõtteliselt kõigile inimestele, kellele meeldib raamatuid lugeda ja kasut
 * Kuldnebors
 * Osta.ee
 
-## 8. Aga mis on meie projekti eelis?
+## 6. Aga mis on meie projekti eelis?
 BookMarket on spetsialiseerunud platvorm, mis tegeleb _ainult _raamatutega
 Me ei müüa kodumasinaid nagu Amazon.
 See võimaldab meile teha meie asi parem, kui konkurentides.
