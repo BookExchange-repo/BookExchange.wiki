@@ -16,7 +16,7 @@ Welcome to the BookExchange wiki!
 
 * <a href="3.-Iteratsiooniaruanne">**3. Iteratsiooniaruanne**</a>
 * <a href="Third-Iteration-Burn-Down-Chart-(scrum)-16.05.18">**Burn-Down Chart 3. Iteratsioon**</a>
-* <a href="%C3%9Clevaade-tootest">**%C3%9Clevaade tootest**</a>
+* <a href="%C3%9Clevaade-tootest">**Ülevaade tootest**</a>
 
 
 
