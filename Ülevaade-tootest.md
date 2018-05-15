@@ -29,7 +29,24 @@
 ## 4. Kellele on BookMarket suunatud?
 Põhimõtteliselt kõigile inimestele, kellele meeldib raamatuid lugeda ja kasutatud või uued raamatud interneti kaudu odavalt osta või mugavalt müüja. Üks fookusgrupp oleks näiteks tudengid, kellele on tihti vaja mingi raamat lugeda, mis raamatukogus ei ole ja kellel raha ressurss on piiratud.
 
-## 5. Meil on palju konkurente:
+## 5. Funktionaalsus
+* Raamatute lisamine müügiks
+* Realiseeritud piltide üleslaadimine kasutades formData ja MultipartFile.
+* Integreeritud WYSIWYG tekstiredaktor nimega CKEditor.
+* Magic Fill - võimaldab automaatselt täitma enamik lünki kasutades raamatu ISBN koodi
+* Paindlik raamatute filtreerimine ja sorteerimine ja otsing.
+* Minu konto
+* Minu jälgimisnimekiri
+* Müügi aktiivsus
+* Isiklik info ja võimalus seda muuda
+* Lisatud modaalsed aknad kasutades plugini Featherlight
+* Autentimine (siin ka Googlei kaudu kasutades OAuthProxy)
+* Pagination (lehekülgedeks jagamine)
+* Statistika
+* Google kaardi integreerimine
+ja veel väga palju erinevaid asju
+
+## 6. Meil on palju konkurente:
 **Maailmas:**
 
 * Amazon
@@ -41,7 +58,7 @@ Põhimõtteliselt kõigile inimestele, kellele meeldib raamatuid lugeda ja kasut
 * Kuldnebors
 * Osta.ee
 
-## 6. Aga mis on meie projekti eelis?
+## 7. Aga mis on meie projekti eelis?
 BookMarket on spetsialiseerunud platvorm, mis tegeleb _ainult _raamatutega
 Me ei müüa kodumasinaid nagu Amazon.
 See võimaldab meile teha meie asi parem, kui konkurentides.
