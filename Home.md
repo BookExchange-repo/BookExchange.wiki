@@ -13,3 +13,7 @@ Welcome to the BookExchange wiki!
 * <a href="Turvatest-25.04.2018">**Turvatest / Security audit - final version - 01.05.2018**</a>
 * <a href="A-B-Testing">**A/B Testing Report**</a>
 
+
+* <a href="3.-Iteratsiooniaruanne">**3. Iteratsiooniaruanne**</a>
+
+
