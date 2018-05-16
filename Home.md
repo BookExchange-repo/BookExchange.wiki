@@ -18,6 +18,6 @@ Welcome to the BookExchange wiki!
 * <a href="Third-Iteration-Burn-Down-Chart-(scrum)-16.05.18">**Burn-Down Chart 3. Iteratsioon**</a>
 * <a href="%C3%9Clevaade-tootest">**Ülevaade tootest**</a>
 * <a href="BookMarket Diagrams">**BookMarket Diagrams**</a>
-
+* <a href="BookMarket-küsitluse-aruanne">BookMarket küsitluse aruanne</a>
 
 
