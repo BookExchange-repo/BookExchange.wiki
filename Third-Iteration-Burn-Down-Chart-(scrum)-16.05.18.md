@@ -1,1 +1,1 @@
-[Third Iteration Burn-Down](http://dijkstra.cs.ttu.ee/~nikopa/tarkvaratehnika/burndown3.png)
+[Third Iteration Burn-Down](https://www.dropbox.com/s/do5xwaiic06ok8s/burndown3.jpg?dl=0)
